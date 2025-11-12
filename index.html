@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Aventureros</title>
+    <link rel="stylesheet" href="./public/vendor/bootstrap/bootstrap-5/css/bootstrap.min.css">
+</head>
+<body>
+    <header>
+        <h1 class="text-center p-3">Club de Aventureros Digitales</h1>
+        <h2 class="text-center">"La era digital es una era de aventuras"</h2>
+        <hr>
+        <nav>
+            <ul class="justify-content-center d-flex list-unstyled">
+                <li class="nav-item p-2">
+                    Inicio  
+                </li>
+                <li class="nav-item p-2">
+                    Actividades
+                </li>
+                <li class="nav-item p-2">
+                    Contacto      
+                </li>
+            </ul>
+        </nav>
+        <hr>
+    </header>
+    <main class="container">
+        <h4 class="text-center p-5"> Registro de aventurero</h4>
+        <form action="server.html" method="get">
+
+            <div class="mb-3">
+                <label for="nombre" class="form-label">Nombre Completo</label>
+                <input 
+                type="text" 
+                class="form-control" 
+                id="nombre" 
+                name="nombre" 
+                minlength="1"
+                maxlength="50"
+                pattern="[A-Za-zÁÉÍÓÚáéíóúÑñ\s]+"
+                title="Ingrese su nombre"
+                value="Nicolas Zurita"
+                required
+                >
+            </div>
+            <div class="mb-3">
+                <label for="email" class="form-label">Correo Electronico</label>
+                <input 
+                type="email" 
+                class="form-control" 
+                id="email" 
+                name="email"
+                title="Ingrese su Correo"
+                value="nico@gmail.com"
+                required
+                >
+            </div>
+            <div class="mb-3">
+                <label for="Contraseña" class="form-label">Contraseña</label>
+                <input 
+                type="password" 
+                class="form-control" 
+                id="Contraseña" 
+                name="Contraseña"
+                minlength="8"
+                pattern="(?=.*[A-Z])(?=.*[a*-z])(?=.*\d)(?=.*[@$!%*?&]){8,}"
+                value="Nico17Z!"
+                title="Cree una contraseña, minimo 8 caracteres, Al menos una mayúscula, una minúscula,
+un número y un símbolo"
+                required
+                >
+            </div>
+            <div class="mb-3">
+                <label for="ConfirContra" class="form-label">Confirmar contraseña:</label>
+                <input
+                type="password"
+                class="form-control"
+                id="ConfirContra"
+                name="ConfirContra"
+                minlength="8"
+                pattern="(?=.*[A-Z])(?=.*[a-z])(?=.*\d)(?=.*[@$!%*?&]){8,}"
+                title="Ingrese la misma contraseña"
+                value="Nico17Z!"
+                required
+                >
+            </div>
+            <div class="mb-3">
+                <label for="edad" class="form-label">Edad:</label>
+                <input
+                type="number"
+                class="form-control"
+                id="edad"
+                name="edad"
+                min="10"
+                max="100"
+                tile="Ingrese su edad"
+                value="20"
+                required
+                >
+            </div>
+            <div class="mb-3">
+                <label for="pais" class="form-label">Pais:</label>
+                <select name="pais" id="pais" required class="form-select" title="Seleccione un pais">
+                    <option value="argentina">Argentina</option>
+                    <option value="brasil">Brasil</option>
+                    <option value="chile">Chile</option>
+                    <option value="colombia">Colombia</option>
+                    <option value="mexico">México</option>
+                    <option value="peru">Perú</option>
+                    <option value="venezuela">Venezuela</option>
+                    <option value="ecuador" selected>Ecuador</option>
+                </select>
+            </div>
+            <div class="mb-3">
+                <fieldset title="Seleccione su genero">
+                <label for="genero">Género:_</label>
+                <input 
+                type="radio"
+                id="masculino"
+                name="genero"
+                value="masculino"
+                checked
+                required
+                >
+                <label for="masculino">Masculino</label> 
+                <input
+                type="radio"
+                id="genero"
+                name="genero"
+                value="femenino"
+                required
+                >
+                <label for="femenino">Femenino</label>
+                <input type="radio"
+                id="otro"
+                name="genero"
+                value="otro"
+                required
+                >
+                <label for="otro">Otro</label>
+                </fieldset>
+            </div>
+            <div class="mb-3">
+
+            </div>
+            <div class="mb-3">
+
+            </div>
+            <div class="mb-3">
+                <legend title="Solo ingrese una">
+                <label for="terminos">Aceptar terminos:_</label>
+
+                <label for="Si">Si</label>
+                <input
+                type="checkbox"
+                id="Si"
+                name="terminos"
+                required
+                checked
+                >                
+                <label for="No">No</label>
+                <input 
+                type="checkbox"
+                id="No"
+                name="terminos"
+                >
+                </legend>
+
+            </div>
+            <div class="container justify-content-center d-flex p-3">
+                <button type="submit" class="btn btn-primary">Registrar</button>
+                <button type="reset" class=" btn btn-primary" style="background-color: brown;">Reiniciar</button>
+            </div>
+        </form>
+    </main>
+    <aside class="p-3">
+        <hr>
+        <h4 class="text-center p-3">Club de Aventureros Digitales</h4>
+        <p class="text-center">"Explora el mundo digital con nosotros y vive aventuras inolvidables en cada clic."</p>
+        <div class="mb-5">
+            <h3 class="text-star">Beneficios</h3>
+            <ol type="1">
+                <li>Descubre temas impresionantes</li>
+                <ul>
+                    <li>
+                        Tecnología
+                    </li>
+                    <li>
+                        Programación
+                    </li>
+                </ul>
+                <li>Conoce gente para intractuar</li>
+                <ul>
+                    <li>
+                        Foros
+                    </li>
+                    <li>
+                        Chats
+                    </li>
+                </ul>
+                <li>Puedes conseguir trabajo</li>
+                <ul>
+                    <li>
+                        Ofertas laborales
+                    </li>
+                    <li>
+                        Prácticas profesionales
+                    </li>
+            </ol> 
+        </div>
+    </aside>
+    <footer>
+        <div style="background-color: black; color: white;">
+            <hr>
+            <div class="text-start mb-4">
+                <p>NicolasZurita-Derechos Reservados</p>
+            </div>
+            <div class="text-end">
+                <p>
+                2025-2026
+                </p>
+            </div>
+        </div>
+    </footer>
+    
+</body>
+</html>
